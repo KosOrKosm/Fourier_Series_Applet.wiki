@@ -36,6 +36,13 @@ If the button is not present on the sidebar, you can use the Help dialogue to op
 </p><br>
 
 <p align="center">
+To add the project's build script, click the + button and locate the build.xml file in the root of the project. Select it and hit OK. You should now be able to see the build configurations of the project.<br>
+<img src="https://user-images.githubusercontent.com/46112489/164112574-edde0d4a-bc61-4d08-ab0c-84ad25ef8c19.png"><br>
+<img src="https://user-images.githubusercontent.com/46112489/164112700-1b3bc3b9-7b11-40dd-a3c7-ddd2562b7a40.png">
+
+</p><br>
+
+<p align="center">
 To test the build script, run the "build-jar" task by double-clicking it. <br>
 If the build is successful, you should be able to find and execute the Jar file in a jars/ directory at the root of the project. <br>
 <img src="https://user-images.githubusercontent.com/46112489/164111480-0da65d8c-143b-46f5-83b0-756e4ae14098.png">
